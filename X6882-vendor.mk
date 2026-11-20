@@ -1219,7 +1219,6 @@ PRODUCT_PACKAGES += \
     libtneclient \
     libtrancamJsonConvertor \
     libtrancam_filelockmgr \
-    libtranlog \
     libtranslator_mapi_v3.0 \
     libtranslator_mdmi_v2.8.2 \
     libtranslator_utils \
